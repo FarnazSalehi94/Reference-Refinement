@@ -1,0 +1,48 @@
+{
+  "hifiasm_gt100kb": {
+    "problems": [],
+    "row": {
+      "assembly": "hifiasm_gt100kb",
+      "job": "2925002",
+      "original_contigs": 153,
+      "original_total_bp": 2896960740,
+      "original_N50_contigs": 144166104,
+      "ragtag_scaffolds": 132,
+      "scaffolds_with_multiple_contigs": 8,
+      "proposed_joins_gap_rows": 21,
+      "scaffold_N50": 144183308,
+      "placed_sequences": "44",
+      "placed_bp": "2886838472",
+      "unplaced_sequences": "109",
+      "unplaced_bp": "10122268",
+      "gap_bp_total": "2100",
+      "scaffolds_reconstructed_identical": 132,
+      "scaffolds_reconstruction_mismatch": 0,
+      "unplaced_identical_standalone": 0,
+      "problems": 0
+    }
+  },
+  "verkko_gt100kb": {
+    "problems": [],
+    "row": {
+      "assembly": "verkko_gt100kb",
+      "job": "2925003",
+      "original_contigs": 214,
+      "original_total_bp": 2898126803,
+      "original_N50_contigs": 146310845,
+      "ragtag_scaffolds": 198,
+      "scaffolds_with_multiple_contigs": 8,
+      "proposed_joins_gap_rows": 16,
+      "scaffold_N50": 146310845,
+      "placed_sequences": "50",
+      "placed_bp": "2885307233",
+      "unplaced_sequences": "164",
+      "unplaced_bp": "12819570",
+      "gap_bp_total": "1600",
+      "scaffolds_reconstructed_identical": 198,
+      "scaffolds_reconstruction_mismatch": 0,
+      "unplaced_identical_standalone": 0,
+      "problems": 0
+    }
+  }
+}

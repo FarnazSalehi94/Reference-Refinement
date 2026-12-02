@@ -33,11 +33,11 @@
   },
   "2871279": {
     "exit_code": "0:0",
-    "state": "RUNNING"
+    "state": "COMPLETED"
   },
   "2871280": {
     "exit_code": "0:0",
-    "state": "PENDING"
+    "state": "CANCELLED by 1011"
   },
   "2871281": {
     "exit_code": "0:0",
@@ -45,18 +45,42 @@
   },
   "2871282": {
     "exit_code": "0:0",
-    "state": "PENDING"
+    "state": "CANCELLED by 1011"
   },
   "2871285": {
-    "exit_code": "0:0",
-    "state": "PENDING"
+    "exit_code": "1:0",
+    "state": "FAILED"
   },
   "2871286": {
     "exit_code": "0:0",
-    "state": "PENDING"
+    "state": "CANCELLED by 1011"
   },
   "2871287": {
     "exit_code": "0:0",
-    "state": "PENDING"
+    "state": "CANCELLED by 1011"
+  },
+  "2924957": {
+    "exit_code": "0:0",
+    "state": "COMPLETED"
+  },
+  "2924972": {
+    "exit_code": "0:0",
+    "state": "COMPLETED"
+  },
+  "2924973": {
+    "exit_code": "0:0",
+    "state": "COMPLETED"
+  },
+  "2925002": {
+    "exit_code": "0:0",
+    "state": "COMPLETED"
+  },
+  "2925003": {
+    "exit_code": "0:0",
+    "state": "COMPLETED"
+  },
+  "2925090": {
+    "exit_code": "0:0",
+    "state": "COMPLETED"
   }
 }

@@ -10,7 +10,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_BYTES = 5 * 1024 * 1024
-ALLOWED = {'.md', '.py', '.slurm', '.json', '.tsv', '.yaml', '.yml', '.svg', '.png'}
+ALLOWED = {'.md', '.py', '.slurm', '.json', '.tsv', '.yaml', '.yml', '.svg', '.png', '.agp'}
 # Assemble patterns so this scanner's own source does not look like a leaked key.
 SECRETS = [
     re.compile(r'-----BEGIN ' + r'(?:RSA |EC |OPENSSH )?PRIVATE KEY-----'),

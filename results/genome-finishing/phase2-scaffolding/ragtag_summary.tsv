@@ -1,0 +1,3 @@
+assembly	job	original_contigs	original_total_bp	original_N50_contigs	ragtag_scaffolds	scaffolds_with_multiple_contigs	proposed_joins_gap_rows	scaffold_N50	placed_sequences	placed_bp	unplaced_sequences	unplaced_bp	gap_bp_total	scaffolds_reconstructed_identical	scaffolds_reconstruction_mismatch	unplaced_identical_standalone	problems
+hifiasm_gt100kb	2925002	153	2896960740	144166104	132	8	21	144183308	44	2886838472	109	10122268	2100	132	0	0	0
+verkko_gt100kb	2925003	214	2898126803	146310845	198	8	16	146310845	50	2885307233	164	12819570	1600	198	0	0	0

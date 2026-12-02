@@ -1,0 +1,22 @@
+{
+  "hifiasm_gt100kb": {
+    "fasta_symlink": "/moosefs/salehi/ref-refine/assemblies/analysis/genome_finishing_v1/phase2_scaffolding/hifiasm_gt100kb/inputs/primary.fasta",
+    "fai_records": 153,
+    "pairs_records_in_header": 153,
+    "pairs_total_lines": 207353551,
+    "pa5_written_lines": 207353551,
+    "compatibility_mismatches": [],
+    "pa5_sha256": "a67be0a2f1bb07d56fcba73943a9b40bd0a1095a6503c9cda464e3a17f21f9c9",
+    "pairs_source": "/moosefs/salehi/ref-refine/assemblies/analysis/comprehensive_evaluation/new_assembly_evaluations_20261117/runs/hic_map_hifiasm_gt100kb_2876891/results/valid_dedup.pairs"
+  },
+  "verkko_gt100kb": {
+    "fasta_symlink": "/moosefs/salehi/ref-refine/assemblies/analysis/genome_finishing_v1/phase2_scaffolding/verkko_gt100kb/inputs/assembly.fasta",
+    "fai_records": 214,
+    "pairs_records_in_header": 214,
+    "pairs_total_lines": 208098662,
+    "pa5_written_lines": 208098662,
+    "compatibility_mismatches": [],
+    "pa5_sha256": "b8a9e40112ab6cb9d5cf0292e5b155ec7913905c5c34da463ec03a4cd353a471",
+    "pairs_source": "/moosefs/salehi/ref-refine/assemblies/analysis/comprehensive_evaluation/new_assembly_evaluations_20261117/runs/hic_map_verkko_gt100kb_2876890/results/valid_dedup.pairs"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "hifiasm_gt100kb": {
+    "problems": [],
+    "row": {
+      "assembly": "hifiasm_gt100kb",
+      "job": "2924972",
+      "original_contigs": 153,
+      "original_total_bp": 2896960740,
+      "original_N50_contigs": 144166104,
+      "yahs_scaffolds": 153,
+      "scaffold_N50": 144166104,
+      "total_bp": 2896960740,
+      "proposed_joins": 0,
+      "gap_bp_introduced": 0,
+      "contigs_broken_or_modified": false,
+      "identical_sequence_records": 153
+    },
+    "agp": "/moosefs/salehi/ref-refine/assemblies/analysis/genome_finishing_v1/phase2_scaffolding/hifiasm_gt100kb/yahs/hifiasm_gt100kb.yahs_scaffolds_final.agp",
+    "fasta": "/moosefs/salehi/ref-refine/assemblies/analysis/genome_finishing_v1/phase2_scaffolding/hifiasm_gt100kb/yahs/hifiasm_gt100kb.yahs_scaffolds_final.fa"
+  },
+  "verkko_gt100kb": {
+    "problems": [],
+    "row": {
+      "assembly": "verkko_gt100kb",
+      "job": "2924973",
+      "original_contigs": 214,
+      "original_total_bp": 2898126803,
+      "original_N50_contigs": 146310845,
+      "yahs_scaffolds": 214,
+      "scaffold_N50": 146310845,
+      "total_bp": 2898126803,
+      "proposed_joins": 0,
+      "gap_bp_introduced": 0,
+      "contigs_broken_or_modified": false,
+      "identical_sequence_records": 214
+    },
+    "agp": "/moosefs/salehi/ref-refine/assemblies/analysis/genome_finishing_v1/phase2_scaffolding/verkko_gt100kb/yahs/verkko_gt100kb.yahs_scaffolds_final.agp",
+    "fasta": "/moosefs/salehi/ref-refine/assemblies/analysis/genome_finishing_v1/phase2_scaffolding/verkko_gt100kb/yahs/verkko_gt100kb.yahs_scaffolds_final.fa"
+  }
+}

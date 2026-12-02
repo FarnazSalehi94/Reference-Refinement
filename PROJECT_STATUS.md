@@ -1,6 +1,6 @@
 # Project status
 
-Observed 2026-11-10 (HPC sacct; source-file checks also required for result imports).
+Observed 2026-12-02 (HPC sacct; source-file checks also required for result imports).
 
 ## Quality-evaluation classification
 
@@ -24,13 +24,19 @@ Completed execution and preliminary interpretation are separate labels. Planning
 | 2871274 | Official GRCr8 verification | COMPLETED | 0:0 |
 | 2871275 | Merqury (three assemblies) — latest completed BN evaluation; interpretation preliminary | COMPLETED | 0:0 |
 | 2871277 | Consistent gap/contiguity statistics | COMPLETED | 0:0 |
-| 2871279 | Hifiasm Hi-C mapping (legacy Cooler stage) | RUNNING | — (not final) |
-| 2871280 | Verkko Hi-C mapping (legacy Cooler stage) | PENDING | — (not final) |
+| 2871279 | Hifiasm Hi-C mapping (legacy Cooler stage) | COMPLETED | 0:0 |
+| 2871280 | Verkko Hi-C mapping (legacy Cooler stage) | CANCELLED by 1011 | 0:0 |
 | 2871281 | Obsolete Hi-C plot job | CANCELLED by 1011 | 0:0 |
-| 2871282 | Pretext maps/snapshots | PENDING | — (not final) |
-| 2871285 | Hifiasm pairs EOF validation | PENDING | — (not final) |
-| 2871286 | Verkko pairs EOF validation | PENDING | — (not final) |
-| 2871287 | Deferred corrected Cooler submission | PENDING | — (not final) |
+| 2871282 | Pretext maps/snapshots | CANCELLED by 1011 | 0:0 |
+| 2871285 | Hifiasm pairs EOF validation | FAILED | 1:0 |
+| 2871286 | Verkko pairs EOF validation | CANCELLED by 1011 | 0:0 |
+| 2871287 | Deferred corrected Cooler submission | CANCELLED by 1011 | 0:0 |
+| 2924957 | bn_p2_prep pairs/FASTA compatibility + PA5 conversion (COMPLETED 0:0) | COMPLETED | 0:0 |
+| 2924972 | bn_p2_yahs hifiasm_gt100kb --no-contig-ec --no-scaffold-ec (COMPLETED 0:0) | COMPLETED | 0:0 |
+| 2924973 | bn_p2_yahs verkko_gt100kb --no-contig-ec --no-scaffold-ec (COMPLETED 0:0) | COMPLETED | 0:0 |
+| 2925002 | bn_p2_ragtag hifiasm_gt100kb scaffold mode vs GRCr8 (COMPLETED 0:0) | COMPLETED | 0:0 |
+| 2925003 | bn_p2_ragtag verkko_gt100kb scaffold mode vs GRCr8 (COMPLETED 0:0) | COMPLETED | 0:0 |
+| 2925090 | bn_p2 yahs DIAGNOSTIC with default EC on hifiasm_gt100kb (not a deliverable; contig breaking prohibited) | COMPLETED | 0:0 |
 
 ## Interpretation and remaining work
 
